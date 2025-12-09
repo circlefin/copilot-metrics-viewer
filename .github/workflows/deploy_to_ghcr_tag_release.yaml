@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   push_to_ghcr:
-    runs-on: ubuntu-latest
+    runs-on: github-hosted-small
     steps:
       - name: Checkout GitHub Action
         uses: actions/checkout@v4
